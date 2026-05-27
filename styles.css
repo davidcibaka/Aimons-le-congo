@@ -1,0 +1,1353 @@
+/* ========================================
+   AIMONS LE CONGO - Feuille de Styles CSS
+   ======================================== */
+
+/* ========================================
+   1. RESET ET BASE
+   ======================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5dc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ========================================
+   2. VARIABLES CSS (Couleurs du thème)
+   ======================================== */
+:root {
+    --vert-foret: #228B22;
+    --vert-emeraude: #2E8B57;
+    --vert-clair: #3CB371;
+    --marron: #8B4513;
+    --or: #FFD700;
+    --jaune-dore: #DAA520;
+    --beige: #f5f5dc;
+    --blanc: #ffffff;
+    --gris-clair: #f5f5f5;
+    --gris: #ddd;
+    --texte: #333;
+    --rouge-danger: #d32f2f;
+    --orange-alerte: #ff9800;
+    --violet: #9C27B0;
+    --bleu: #1976D2;
+}
+
+/* ========================================
+   3. TYPOGRAPHIE
+   ======================================== */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: 2.5em;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-size: 1.8em;
+}
+
+h3 {
+    font-size: 1.3em;
+}
+
+p {
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+ul, ol {
+    padding-left: 20px;
+}
+
+li {
+    line-height: 2;
+}
+
+code {
+    background-color: #e0e0e0;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: monospace;
+}
+
+/* ========================================
+   4. EN-TETE (HEADER)
+   ======================================== */
+header {
+    background-color: var(--vert-foret);
+    color: var(--blanc);
+    padding: 30px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin: 10px 0 0 0;
+    font-size: 1.1em;
+}
+
+/* ========================================
+   5. NAVIGATION
+   ======================================== */
+nav {
+    background-color: var(--vert-emeraude);
+    padding: 15px 0;
+    text-align: center;
+}
+
+nav a {
+    color: var(--blanc);
+    margin: 0 20px;
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 10px 15px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: rgba(0, 0, 0, 0.2);
+    color: var(--or);
+}
+
+nav a.active {
+    color: var(--or);
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* Navigation responsive */
+@media (max-width: 768px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+    }
+    
+    nav a {
+        margin: 0;
+    }
+}
+
+/* ========================================
+   6. SECTIONS HERO / BANNIERE
+   ======================================== */
+.hero {
+    background-color: var(--vert-clair);
+    color: var(--blanc);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 2.2em;
+    margin: 0 0 20px 0;
+}
+
+.hero p {
+    font-size: 1.3em;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+.banniere {
+    color: var(--blanc);
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.banniere h2 {
+    font-size: 2.2em;
+    margin: 0;
+}
+
+.banniere p {
+    font-size: 1.2em;
+    margin: 15px 0 0 0;
+}
+
+.banniere-parcs {
+    background-color: var(--vert-clair);
+}
+
+.banniere-animaux {
+    background-color: var(--marron);
+}
+
+.banniere-apropos {
+    background-color: var(--vert-emeraude);
+}
+
+/* ========================================
+   7. CONTENU PRINCIPAL
+   ======================================== */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.section-intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-intro p {
+    font-size: 1.15em;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* ========================================
+   8. CARTES ET BOITES
+   ======================================== */
+.carte {
+    background-color: var(--blanc);
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 40px;
+}
+
+.carte-bordure-verte {
+    border: 3px solid var(--vert-foret);
+}
+
+.carte-bordure-marron {
+    border: 3px solid var(--marron);
+}
+
+.carte-bordure-or {
+    border: 3px solid var(--jaune-dore);
+}
+
+.carte-bordure-emeraude {
+    border: 3px solid var(--vert-emeraude);
+}
+
+.carte-animal {
+    background-color: var(--blanc);
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-left: 6px solid var(--vert-foret);
+}
+
+.carte-animal.marron {
+    border-left-color: var(--marron);
+}
+
+.carte-animal.violet {
+    border-left-color: var(--violet);
+}
+
+.carte-animal.or {
+    border-left-color: var(--jaune-dore);
+}
+
+.carte-animal.emeraude {
+    border-left-color: var(--vert-emeraude);
+}
+
+.carte-animal.bleu {
+    border-left-color: var(--bleu);
+}
+
+/* ========================================
+   9. BOITES D'INFORMATION
+   ======================================== */
+.info-box {
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.info-box-verte {
+    background-color: #e8f5e9;
+}
+
+.info-box-beige {
+    background-color: #fef3e2;
+}
+
+.info-box-jaune {
+    background-color: #fffde7;
+}
+
+.info-box-turquoise {
+    background-color: #e0f2f1;
+}
+
+.info-box-violet {
+    background-color: #f3e5f5;
+}
+
+.info-box-bleu {
+    background-color: #e3f2fd;
+}
+
+/* ========================================
+   10. TITRES DE SECTION
+   ======================================== */
+.titre-section {
+    text-align: center;
+    font-size: 1.8em;
+    border-bottom: 3px solid var(--vert-foret);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.titre-carte {
+    margin-top: 0;
+    font-size: 1.8em;
+    border-bottom: 2px solid;
+    padding-bottom: 10px;
+}
+
+.titre-carte.vert {
+    color: var(--vert-foret);
+    border-color: var(--vert-foret);
+}
+
+.titre-carte.marron {
+    color: var(--marron);
+    border-color: var(--marron);
+}
+
+.titre-carte.or {
+    color: var(--jaune-dore);
+    border-color: var(--jaune-dore);
+}
+
+.titre-carte.emeraude {
+    color: var(--vert-emeraude);
+    border-color: var(--vert-emeraude);
+}
+
+.titre-carte.violet {
+    color: var(--violet);
+    border-color: var(--violet);
+}
+
+.titre-carte.bleu {
+    color: var(--bleu);
+    border-color: var(--bleu);
+}
+
+/* ========================================
+   11. TABLEAUX
+   ======================================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-info td {
+    padding: 8px;
+}
+
+.table-info td:first-child {
+    font-weight: bold;
+}
+
+.table-complete {
+    margin-top: 20px;
+}
+
+.table-complete thead tr {
+    background-color: var(--vert-foret);
+    color: var(--blanc);
+}
+
+.table-complete th {
+    padding: 15px;
+    text-align: left;
+}
+
+.table-complete td {
+    padding: 12px;
+    border-bottom: 1px solid var(--gris);
+}
+
+.table-complete tbody tr:nth-child(odd) {
+    background-color: var(--gris-clair);
+}
+
+/* ========================================
+   12. BOUTONS
+   ======================================== */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-vert {
+    background-color: var(--vert-foret);
+    color: var(--blanc);
+}
+
+.btn-vert:hover {
+    background-color: #1a6b1a;
+    transform: translateY(-2px);
+}
+
+.btn-marron {
+    background-color: var(--marron);
+    color: var(--blanc);
+}
+
+.btn-marron:hover {
+    background-color: #6d3710;
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   13. GRILLES ET FLEXBOX
+   ======================================== */
+.flex-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.flex-center {
+    justify-content: center;
+    align-items: center;
+}
+
+.flex-between {
+    justify-content: space-between;
+}
+
+.carte-apercu {
+    background-color: var(--blanc);
+    border: 2px solid;
+    border-radius: 10px;
+    padding: 25px;
+    width: 280px;
+    text-align: center;
+}
+
+.carte-apercu h3 {
+    margin-top: 0;
+}
+
+.carte-apercu p {
+    line-height: 1.6;
+}
+
+.carte-outil {
+    flex: 1;
+    min-width: 250px;
+    background-color: var(--blanc);
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px solid;
+}
+
+.carte-outil h4 {
+    margin-top: 0;
+}
+
+.carte-tech {
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.carte-tech .icone {
+    font-size: 3em;
+}
+
+.carte-tech h3 {
+    margin: 10px 0;
+}
+
+/* ========================================
+   14. ELEMENTS SPECIAUX
+   ======================================== */
+.separateur {
+    border: none;
+    border-top: 2px dashed var(--marron);
+    margin: 40px 0;
+}
+
+.boite-protection {
+    background-color: var(--blanc);
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 5px solid var(--vert-foret);
+}
+
+.boite-protection h2 {
+    color: var(--vert-foret);
+    margin-top: 0;
+}
+
+.message-sensibilisation {
+    color: var(--blanc);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.message-sensibilisation.vert {
+    background-color: var(--vert-foret);
+}
+
+.message-sensibilisation.marron {
+    background-color: var(--marron);
+}
+
+.message-sensibilisation h3 {
+    margin-top: 0;
+    font-size: 1.5em;
+}
+
+.message-sensibilisation p {
+    font-size: 1.1em;
+}
+
+.note-importante {
+    background-color: var(--beige);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 25px;
+    border-left: 4px solid var(--vert-emeraude);
+}
+
+.note-importante h4 {
+    color: var(--vert-emeraude);
+    margin-top: 0;
+}
+
+/* ========================================
+   15. COULEURS DE TEXTE
+   ======================================== */
+.text-vert {
+    color: var(--vert-foret);
+}
+
+.text-marron {
+    color: var(--marron);
+}
+
+.text-or {
+    color: var(--jaune-dore);
+}
+
+.text-emeraude {
+    color: var(--vert-emeraude);
+}
+
+.text-violet {
+    color: var(--violet);
+}
+
+.text-bleu {
+    color: var(--bleu);
+}
+
+.text-danger {
+    color: var(--rouge-danger);
+}
+
+.text-alerte {
+    color: var(--orange-alerte);
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-justify {
+    text-align: justify;
+}
+
+.text-bold {
+    font-weight: bold;
+}
+
+/* ========================================
+   16. STATUTS DE CONSERVATION
+   ======================================== */
+.statut-critique {
+    color: var(--rouge-danger);
+    font-weight: bold;
+}
+
+.statut-danger {
+    color: var(--rouge-danger);
+    font-weight: bold;
+}
+
+.statut-vulnerable {
+    color: var(--orange-alerte);
+    font-weight: bold;
+}
+
+.endemique {
+    color: var(--vert-foret);
+    font-weight: bold;
+}
+
+/* ========================================
+   17. PIED DE PAGE (FOOTER)
+   ======================================== */
+footer {
+    background-color: var(--vert-foret);
+    color: var(--blanc);
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer .slogan {
+    font-size: 1.1em;
+}
+
+footer .projet-info {
+    font-size: 0.9em;
+    margin-top: 10px;
+}
+
+footer hr {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    margin: 20px auto;
+    width: 50%;
+}
+
+footer .copyright {
+    font-size: 0.85em;
+}
+
+/* ========================================
+   18. RESPONSIVE DESIGN
+   ======================================== */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.8em;
+    }
+    
+    h2 {
+        font-size: 1.5em;
+    }
+    
+    .hero {
+        padding: 40px 15px;
+    }
+    
+    .hero h2 {
+        font-size: 1.8em;
+    }
+    
+    .hero p {
+        font-size: 1.1em;
+    }
+    
+    main {
+        padding: 20px 15px;
+    }
+    
+    .carte {
+        padding: 20px;
+    }
+    
+    .flex-container {
+        flex-direction: column;
+    }
+    
+    .carte-apercu {
+        width: 100%;
+    }
+    
+    .carte-outil,
+    .carte-tech {
+        min-width: 100%;
+    }
+    
+    table {
+        font-size: 0.9em;
+    }
+    
+    .table-complete th,
+    .table-complete td {
+        padding: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 20px 15px;
+    }
+    
+    h1 {
+        font-size: 1.5em;
+    }
+    
+    nav a {
+        font-size: 1em;
+        padding: 8px 12px;
+    }
+    
+    .banniere {
+        padding: 30px 15px;
+    }
+    
+    .banniere h2 {
+        font-size: 1.6em;
+    }
+}
+
+/* ========================================
+   19. ANIMATIONS
+   ======================================== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.carte {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Hover effects */
+.carte:hover {
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+.carte-apercu:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+/* ========================================
+   20. UTILITAIRES
+   ======================================== */
+.mb-0 { margin-bottom: 0; }
+.mb-10 { margin-bottom: 10px; }
+.mb-20 { margin-bottom: 20px; }
+.mb-40 { margin-bottom: 40px; }
+
+.mt-0 { margin-top: 0; }
+.mt-10 { margin-top: 10px; }
+.mt-20 { margin-top: 20px; }
+
+.p-15 { padding: 15px; }
+.p-20 { padding: 20px; }
+.p-25 { padding: 25px; }
+
+/* ========================================
+   21. STYLES JAVASCRIPT
+   ======================================== */
+
+/* --- Menu Hamburger (Mobile) --- */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.hamburger-line {
+    width: 25px;
+    height: 3px;
+    background-color: var(--blanc);
+    transition: all 0.3s ease;
+}
+
+.hamburger.active .hamburger-line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active .hamburger-line:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active .hamburger-line:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+}
+
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+    
+    nav {
+        position: relative;
+    }
+    
+    nav a {
+        display: none;
+    }
+    
+    nav.nav-open a {
+        display: block;
+    }
+}
+
+/* --- Bouton Retour en Haut --- */
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: var(--vert-foret);
+    color: var(--blanc);
+    border: none;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.back-to-top:hover {
+    background-color: var(--vert-emeraude);
+    transform: translateY(-3px);
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* --- Bouton Mode Sombre --- */
+.dark-mode-toggle {
+    position: fixed;
+    top: 100px;
+    right: 30px;
+    width: 45px;
+    height: 45px;
+    background-color: var(--marron);
+    color: var(--blanc);
+    border: none;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.dark-mode-toggle:hover {
+    transform: scale(1.1);
+}
+
+/* --- Mode Sombre --- */
+body.dark-mode {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+}
+
+body.dark-mode header {
+    background-color: #16213e;
+}
+
+body.dark-mode nav {
+    background-color: #0f3460;
+}
+
+body.dark-mode .carte,
+body.dark-mode .carte-animal,
+body.dark-mode .carte-apercu,
+body.dark-mode .carte-outil,
+body.dark-mode .carte-tech,
+body.dark-mode .boite-protection {
+    background-color: #16213e;
+    color: #e0e0e0;
+}
+
+body.dark-mode .info-box-verte {
+    background-color: #1a3a2a;
+}
+
+body.dark-mode .info-box-beige {
+    background-color: #3d2f1e;
+}
+
+body.dark-mode .info-box-jaune {
+    background-color: #3d3a1e;
+}
+
+body.dark-mode .info-box-turquoise {
+    background-color: #1a3a3a;
+}
+
+body.dark-mode .info-box-violet {
+    background-color: #2d1a3a;
+}
+
+body.dark-mode .info-box-bleu {
+    background-color: #1a2a3d;
+}
+
+body.dark-mode .table-complete td {
+    border-color: #333;
+}
+
+body.dark-mode .table-complete tbody tr:nth-child(odd) {
+    background-color: #1a2a3d;
+}
+
+body.dark-mode footer {
+    background-color: #16213e;
+}
+
+body.dark-mode code {
+    background-color: #2d2d44;
+}
+
+body.dark-mode .note-importante {
+    background-color: #2d2d44;
+}
+
+/* --- Animations au Scroll --- */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.reveal.revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- Header Scrolled --- */
+header.header-scrolled {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    padding: 15px 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+header.header-scrolled + nav {
+    margin-top: 100px;
+}
+
+header.header-scrolled h1 {
+    font-size: 1.8em;
+}
+
+header.header-scrolled p {
+    font-size: 0.9em;
+}
+
+/* --- Lightbox --- */
+.lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.lightbox.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.lightbox-image {
+    max-width: 90%;
+    max-height: 80%;
+    object-fit: contain;
+}
+
+.lightbox-caption {
+    color: var(--blanc);
+    margin-top: 15px;
+    font-size: 1.1em;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: var(--blanc);
+    font-size: 40px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.lightbox-close:hover {
+    color: var(--or);
+}
+
+/* --- Accordeon --- */
+.accordion-item {
+    background-color: var(--blanc);
+    margin-bottom: 10px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--gris);
+}
+
+.accordion-header {
+    padding: 15px 20px;
+    background-color: var(--vert-foret);
+    color: var(--blanc);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+}
+
+.accordion-header:hover {
+    background-color: var(--vert-emeraude);
+}
+
+.accordion-header::after {
+    content: '+';
+    font-size: 1.5em;
+    transition: transform 0.3s ease;
+}
+
+.accordion-item.active .accordion-header::after {
+    transform: rotate(45deg);
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    padding: 0 20px;
+}
+
+.accordion-item.active .accordion-content {
+    padding: 20px;
+}
+
+/* --- Quiz --- */
+#quiz-container {
+    background-color: var(--blanc);
+    padding: 30px;
+    border-radius: 15px;
+    border: 3px solid var(--vert-foret);
+}
+
+.quiz-progress {
+    text-align: center;
+    color: var(--vert-foret);
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.quiz-question {
+    color: var(--vert-foret);
+    margin-bottom: 20px;
+    font-size: 1.3em;
+}
+
+.quiz-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.quiz-option {
+    padding: 15px 20px;
+    background-color: var(--gris-clair);
+    border: 2px solid var(--gris);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    text-align: left;
+    transition: all 0.3s ease;
+}
+
+.quiz-option:hover:not(:disabled) {
+    background-color: var(--vert-clair);
+    color: var(--blanc);
+    border-color: var(--vert-clair);
+}
+
+.quiz-option:disabled {
+    cursor: not-allowed;
+}
+
+.quiz-option.correct {
+    background-color: var(--vert-foret);
+    color: var(--blanc);
+    border-color: var(--vert-foret);
+}
+
+.quiz-option.incorrect {
+    background-color: var(--rouge-danger);
+    color: var(--blanc);
+    border-color: var(--rouge-danger);
+}
+
+.quiz-feedback {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.feedback-correct {
+    color: var(--vert-foret);
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.feedback-incorrect {
+    color: var(--rouge-danger);
+    font-weight: bold;
+}
+
+.quiz-next {
+    margin-top: 15px;
+    padding: 12px 25px;
+    background-color: var(--vert-foret);
+    color: var(--blanc);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.quiz-next:hover {
+    background-color: var(--vert-emeraude);
+}
+
+.quiz-results {
+    text-align: center;
+}
+
+.quiz-results h3 {
+    color: var(--vert-foret);
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+
+.quiz-score {
+    margin-bottom: 15px;
+}
+
+.score-number {
+    font-size: 4em;
+    color: var(--vert-foret);
+    font-weight: bold;
+}
+
+.score-percentage {
+    font-size: 1.3em;
+    color: var(--marron);
+    margin-bottom: 10px;
+}
+
+.score-message {
+    font-size: 1.1em;
+    color: var(--texte);
+    margin-bottom: 25px;
+}
+
+.quiz-restart {
+    padding: 15px 30px;
+    background-color: var(--marron);
+    color: var(--blanc);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.quiz-restart:hover {
+    background-color: #6d3710;
+}
+
+/* --- Tooltips --- */
+[data-tooltip] {
+    position: relative;
+    cursor: help;
+}
+
+.tooltip {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: var(--blanc);
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 0.85em;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 100;
+}
+
+.tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 6px solid transparent;
+    border-top-color: #333;
+}
+
+[data-tooltip]:hover .tooltip {
+    opacity: 1;
+    visibility: visible;
+    bottom: calc(100% + 10px);
+}
+
+/* --- Recherche --- */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+#search-input {
+    flex: 1;
+    min-width: 200px;
+    padding: 12px 15px;
+    border: 2px solid var(--vert-foret);
+    border-radius: 8px;
+    font-size: 1em;
+}
+
+#search-input:focus {
+    outline: none;
+    border-color: var(--vert-emeraude);
+    box-shadow: 0 0 5px rgba(46, 139, 87, 0.3);
+}
+
+#search-btn,
+#clear-search {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+#search-btn {
+    background-color: var(--vert-foret);
+    color: var(--blanc);
+}
+
+#search-btn:hover {
+    background-color: var(--vert-emeraude);
+}
+
+#clear-search {
+    background-color: var(--marron);
+    color: var(--blanc);
+}
+
+#clear-search:hover {
+    background-color: #6d3710;
+}
+
+#search-results {
+    padding: 10px 0;
+    color: var(--vert-foret);
+}
+
+.search-highlight {
+    background-color: var(--or);
+    padding: 2px 4px;
+    border-radius: 3px;
+}
+
+/* --- Typewriter --- */
+.typewriter {
+    visibility: hidden;
+    border-right: 3px solid var(--vert-foret);
+    animation: blink-caret 0.75s step-end infinite;
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent; }
+    50% { border-color: var(--vert-foret); }
+}
+
+/* --- Date et Heure --- */
+#datetime {
+    background-color: var(--vert-foret);
+    color: var(--blanc);
+    padding: 10px 20px;
+    border-radius: 8px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+/* --- Compteurs --- */
+.counter {
+    font-size: 3em;
+    font-weight: bold;
+    color: var(--vert-foret);
+}
